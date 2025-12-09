@@ -1,0 +1,6 @@
+@GlobalException_HostAddress = http://localhost:5239
+
+GET {{GlobalException_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

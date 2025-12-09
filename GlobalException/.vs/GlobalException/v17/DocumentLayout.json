@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Global Exception and Custom Middleware\\GlobalException\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF0A67A5-529B-4376-A5C7-C100237907F2}|GlobalException.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\global exception and custom middleware\\globalexception\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF0A67A5-529B-4376-A5C7-C100237907F2}|GlobalException.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF0A67A5-529B-4376-A5C7-C100237907F2}|GlobalException.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\global exception and custom middleware\\globalexception\\middleware\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF0A67A5-529B-4376-A5C7-C100237907F2}|GlobalException.csproj|solutionrelative:middleware\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF0A67A5-529B-4376-A5C7-C100237907F2}|GlobalException.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\global exception and custom middleware\\globalexception\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF0A67A5-529B-4376-A5C7-C100237907F2}|GlobalException.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF0A67A5-529B-4376-A5C7-C100237907F2}|GlobalException.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\global exception and custom middleware\\globalexception\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FF0A67A5-529B-4376-A5C7-C100237907F2}|GlobalException.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Global Exception and Custom Middleware\\GlobalException\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Global Exception and Custom Middleware\\GlobalException\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T04:14:31.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Global Exception and Custom Middleware\\GlobalException\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Global Exception and Custom Middleware\\GlobalException\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-23T16:29:59.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Global Exception and Custom Middleware\\GlobalException\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Global Exception and Custom Middleware\\GlobalException\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAQwCEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T15:48:34.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GlobalExceptionMiddleware.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Global Exception and Custom Middleware\\GlobalException\\Middleware\\GlobalExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Middleware\\GlobalExceptionMiddleware.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Global Exception and Custom Middleware\\GlobalException\\Middleware\\GlobalExceptionMiddleware.cs",
+              "RelativeToolTip": "Middleware\\GlobalExceptionMiddleware.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAwEYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T15:41:37.14Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
